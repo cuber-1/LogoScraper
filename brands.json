@@ -1,0 +1,7 @@
+[
+  { "name": "Apple", "domain": "apple.com" },
+  { "name": "GitHub", "domain": "github.com" },
+  { "name": "Stripe", "domain": "stripe.com" },
+  { "name": "Vercel", "domain": "vercel.com" },
+  { "name": "Linear", "domain": "linear.app" }
+]
